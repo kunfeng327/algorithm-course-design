@@ -1,0 +1,29 @@
+﻿# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Course design artifacts
+*.zip
+*.out
+output/
+
+# Build artifacts
+build/
+dist/
+*.o
+*.exe
+*.class
